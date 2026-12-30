@@ -109,6 +109,7 @@ Vibe coders range from non-technical founders building MVPs with zero prior codi
 - [Indie Hackers](https://indiehackers.com) - Not AI-specific but heavily frequented by solo founders using vibe coding to build products.
 - [Buildspace](https://buildspace.so) - Cohort-based community for builders. Increasingly AI and agent-focused.
 - [AI Tinkerers](https://aitinkerers.org) - In-person and online meetup network for people building with LLMs. Active in many cities.
+- [Vibe Coders Club](https://www.skool.com/vibe-coders-club-7300) - Free Skool community for building apps with AI, with courses on Cursor, Codex and vibe coding skills.
 
 ---
 
